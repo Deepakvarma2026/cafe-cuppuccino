@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAFE CAPPUCCINO (RAJPATH)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="login-box" id="login">
+
+<h1>CAFE CAPPUCCINO (RAJPATH)</h1>
+
+<h3>Manager Login</h3>
+
+<input type="text" id="username" placeholder="Username">
+
+<input type="password" id="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<p id="error"></p>
+
+</div>
+
+<div id="dashboard" style="display:none;">
+
+<h2>Today's Attendance</h2>
+
+<table>
+
+<tr>
+<th>Staff Name</th>
+<th>Present</th>
+<th>Absent</th>
+</tr>
+
+<tr>
+<td>Bharatsinh</td>
+<td><input type="radio" name="bharat" value="Present"></td>
+<td><input type="radio" name="bharat" value="Absent"></td>
+</tr>
+
+<tr>
+<td>Shakshi</td>
+<td><input type="radio" name="shakshi" value="Present"></td>
+<td><input type="radio" name="shakshi" value="Absent"></td>
+</tr>
+
+<tr>
+<td>Deepak</td>
+<td><input type="radio" name="deepak" value="Present"></td>
+<td><input type="radio" name="deepak" value="Absent"></td>
+</tr>
+
+<tr>
+<td>Amit</td>
+<td><input type="radio" name="amit" value="Present"></td>
+<td><input type="radio" name="amit" value="Absent"></td>
+</tr>
+
+<tr>
+<td>Ravindra</td>
+<td><input type="radio" name="ravindra" value="Present"></td>
+<td><input type="radio" name="ravindra" value="Absent"></td>
+</tr>
+
+<tr>
+<td>Sashi</td>
+<td><input type="radio" name="sashi" value="Present"></td>
+<td><input type="radio" name="sashi" value="Absent"></td>
+</tr>
+
+<tr>
+<td>Hitesh</td>
+<td><input type="radio" name="hitesh" value="Present"></td>
+<td><input type="radio" name="hitesh" value="Absent"></td>
+</tr>
+
+</table>
+
+<button onclick="saveAttendance()">Save Attendance</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
